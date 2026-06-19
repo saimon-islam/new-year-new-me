@@ -1,0 +1,90 @@
+/* =====================
+   RESET & BASE
+   ===================== */
+
+/* সব element এর default margin, padding শূন্য করা */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    /* box-sizing মানে padding যোগ হলেও width বাড়বে না */
+}
+
+/* পুরো পেজের ফন্ট সেট */
+body {
+    font-family: Arial, sans-serif;
+    color: #333333;
+}
+
+/* =====================
+   VARIABLES (রঙ)
+   ===================== */
+
+:root {
+    --primary-color: #E8572A;   /* কমলা রঙ — বাটন, হাইলাইটে */
+    --text-dark: #333333;       /* গাঢ় টেক্সট */
+    --text-white: #ffffff;      /* সাদা টেক্সট */
+    --bg-dark: #1a1a1a;         /* Footer এর কালো ব্যাকগ্রাউন্ড */
+}
+
+/* =====================
+   BUTTON STYLE
+   ===================== */
+
+/* দুটো জায়গায় btn-primary আছে তাই এক জায়গায় লিখলেই হবে */
+.btn-primary {
+    background-color: var(--primary-color);
+    color: var(--text-white);
+    border: none;
+    padding: 12px 30px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.btn-outline {
+    background-color: transparent;
+    color: var(--text-white);
+    border: 2px solid var(--text-white);
+    padding: 12px 30px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+/* =====================
+   HERO SECTION
+   ===================== */
+
+.hero {
+    display: flex;              /* দুটো div পাশাপাশি রাখবে */
+    align-items: center;        /* উপর-নিচ বরাবর মাঝখানে রাখবে */
+    background-color: #f0f0f0;  /* হালকা ধূসর ব্যাকগ্রাউন্ড */
+    padding: 60px;              /* চারদিকে ফাঁকা জায়গা */
+}
+
+.hero-image {
+    width: 100%;                 /* বাম দিক  জায়গা নেবে */
+}
+
+.hero-image img {
+    width: 100%;                /* ছবি তার container এর পুরো জায়গা নেবে */
+}
+
+.hero-content {
+    width: 50%;                 /* ডান দিক অর্ধেক জায়গা নেবে */
+    text-align: right;          /* টেক্সট ডান দিকে align */
+    padding-left: 40px;         /* ছবি আর টেক্সটের মাঝে ফাঁকা */
+}
+
+.hero-title {
+    font-size: 48px;            /* বড় হেডিং */
+    font-weight: 700;           /* মোটা */
+    line-height: 1.2;           /* লাইনের মাঝে ফাঁকা */
+    margin-bottom: 20px;        /* নিচে ফাঁকা */
+}
+
+.hero-para {
+    font-size: 14px;
+    color: #666666;             /* হালকা ধূসর টেক্সট */
+    margin-bottom: 30px;        /* বাটনের আগে ফাঁকা */
+    line-height: 1.6;           /* লাইনের মাঝে ফাঁকা — পড়তে সুবিধা */
+}
